@@ -2,7 +2,7 @@ I've got an external monitor that's occasionally hooked up to my laptop. I have 
 
 I store these configurations in a JSON file in my home directory, and I've written a small script to select and apply them.
 
-### Selection Script
+### The Script
 
 ```ruby
 #!/usr/bin/env ruby
