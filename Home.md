@@ -1,1 +1,4 @@
-Welcome to the fuzz wiki!
+## Some Sample Scripts
+
+* [[A Unicode Snippet Inserter]]
+* [[Choosing a Monitor Configuration]]
